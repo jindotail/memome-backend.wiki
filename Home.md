@@ -13,4 +13,20 @@
 
 위 두 글을 참고해서 구조를 잡았다. 
 
- 
+## TDD
+
+테스트 중독자는 어쩔 수 없이 테스트부터 짜야 마음이 편하다. 세상만사 누구를 믿고 살겠는가? 테스트를 믿고 살아야지. nest로 e2e 테스트는 구현해봤는데 express로는 처음이었다. 그래서 아래 링크를 참고해서 jest와 supertest로 e2e 테스트를 구현했다.
+
+- [https://dev.to/nedsoft/testing-nodejs-express-api-with-jest-and-supertest-1km6](https://dev.to/nedsoft/testing-nodejs-express-api-with-jest-and-supertest-1km6) 
+
+이번 프로젝트의 또 다른 목표는 TDD 방식으로 프로젝트를 구현해보는 것이다. 
+
+1. 뼈대 코드를 짠다. 뼈대 코드는 로직 없이 정해져있는 결과값만 리턴하는 코드를 말한다.
+2. 테스트를 짠다. router를 구현하면 e2e 테스트를 짜고 함수를 구현하면 unit 테스트를 구현한다.
+3. 테스트가 빨간불이 뜨는 걸 확인한다
+4. 코드를 짠다
+5. 전부 녹색불로 만든다
+
+
+
+
