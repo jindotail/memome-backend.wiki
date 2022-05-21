@@ -31,6 +31,35 @@
 4. 코드를 짠다
 5. 전부 녹색불로 만든다
 
+## 변수 이름을 어떻게 짓느냐
+
+댓글 가져오는 기능의 service와 db를 구현할 때 함수 이름을 어떻게 지어야 할지 고민이었다. find와 get! 둘 다 비슷한 의미이긴 한데 find는 검색해서 값을 들고오고 get은 함수 자체가 값을 들고오고.. 그런데 callee의 입장에서 생각하면 값을 가져오는게 중요하지 검색을 한다는 사실이 중요할까? 그런데 그럼 다른 계산 함수에도 전부 무지성 getXX 식으로 이름을 지을 수 있고.. 고민이었다. 마침 저녁시간이어서 저녁을 먹으면서도 어떤 이름이 좋을까 고민했지만 늘 그렇듯 명확한 답은 나오지 않았다. 결국 stackoverflow의 힘을 빌렸다. 
+
+- [https://softwareengineering.stackexchange.com/questions/182113/how-and-why-to-decide-between-naming-methods-with-get-and-find-prefixes](https://softwareengineering.stackexchange.com/questions/182113/how-and-why-to-decide-between-naming-methods-with-get-and-find-prefixes)
+
+2013년 글이다. 이때부터 개발자들이 고민을 했다는 사실에 안도한다 (나만 그런게 아니었구나). 
+
+get
+- 검색 시간이 아주 짧은 경우
+find
+- 검색 시간이 조금 더 긴 경우
+정리를 해보면 검색 시간으로 나눌 수 있다. 그렇다면 service는 get, db는 find를 사용할 수 있겠구나.
+
+다른 의견도 있다.
+
+get
+- 실패할 수 없다
+- null을 리턴하지 않는다, thow를 한다
+find
+- 실패할 수 있다
+- null을 리턴할 수 있다
+
+요건 난 모호하다고 생각한다. 밑의 의견처럼 find가 optional을 반환한다면? 댓글은 get은 가져오는게 존재한다고 확실함 / find는 존재할 수도 있고 존재하지 않을 수도 있다. 그러므로 없을 수 있다는 걸 예상 가능하다. 이게 너무 헷갈린다ㅋㅋㅋ 이해는 했는데 사용할 때마다 의미를 생각하는게 번거롭다. 바로 와닿지도 않고. 그래도 위에서 계획한대로 service단은 get, db는 find를 쓴다고 가정하면 db에서 find를 하는 건 값이 없을 수 있다는 걸 가정한다. service의 get은 값을 들고와야 하니 만약 검색 결과가 존재하지 않더라도 빈 리스트를 리턴하면 된다. 들어맞는다. 이대로 가야겠다. 
+
+
+
+
+
 
 
 
