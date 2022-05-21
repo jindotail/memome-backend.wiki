@@ -8,7 +8,7 @@
 
 ## 프로젝트 구조
 
-- [https://blog.logrocket.com/organizing-express-js-project-structure-better-productivity/](https://blog.logrocket.com/organizing-express-js-project-structure-better-productivity/)
+- (https://blog.logrocket.com/organizing-express-js-project-structure-better-productivity/)[https://blog.logrocket.com/organizing-express-js-project-structure-better-productivity/]
 - [https://softwareontheroad.com/ideal-nodejs-project-structure/](https://softwareontheroad.com/ideal-nodejs-project-structure/)
 
 위 두 글을 참고해서 구조를 잡았다. 
