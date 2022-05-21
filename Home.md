@@ -65,7 +65,7 @@ create시에 201 상태값 말고 내려줘야할게 있을까? 안 내려줘도
 
 ## 참고자료
 
-- (https://www.tutorialspoint.com/expressjs/index.htm)[https://www.tutorialspoint.com/expressjs/index.htm]
+- [https://www.tutorialspoint.com/expressjs/index.htm](https://www.tutorialspoint.com/expressjs/index.htm)
 
 express 참고
 
