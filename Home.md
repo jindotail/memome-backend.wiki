@@ -63,5 +63,9 @@ find
 
 create시에 201 상태값 말고 내려줘야할게 있을까? 안 내려줘도 되려나? 그리고 이런 것마저 await을 해야 할까? 모든 것에 await을 붙이는데 회의감이 든다. 비동기적이 되면 안 되나?
 
+## 참고자료
 
+- (https://www.tutorialspoint.com/expressjs/index.htm)[https://www.tutorialspoint.com/expressjs/index.htm]
+
+express 참고
 
