@@ -15,9 +15,13 @@
 
 ## TDD
 
-테스트 중독자는 어쩔 수 없이 테스트부터 짜야 마음이 편하다. 세상만사 누구를 믿고 살겠는가? 테스트를 믿고 살아야지. nest로 e2e 테스트는 구현해봤는데 express로는 처음이었다. 그래서 아래 링크를 참고해서 jest와 supertest로 e2e 테스트를 구현했다.
+테스트 중독자는 어쩔 수 없이 테스트부터 짜야 마음이 편하다. 세상만사 누구를 믿고 살겠는가? 테스트를 믿고 살아야지. nest로 e2e 테스트는 구현해봤는데 express로는 처음이었다. 그래서 여러 글을 참고해서 jest와 supertest로 e2e 테스트를 구현했다. 여담이지만 테스트 세팅하는게 너무 힘들었다ㅠㅠ. 그냥 구현하면 import를 사용할 수 없다고 뜬다. 그래서 es6 -> es5로 바벨을 사용해야 하고, 또 ts로 되어있는 파일이라 js로 변환해야 하나 싶었다. 그래서 결국은 설정이 어렵고 내가 야매로 이리저리 찾아서 해결할 수 없다고 판단했다. 내 해결방법은 `jest express tyscript e2e test` 요런식으로 검색한 다음 예시를 그대로 따로 했다. 아래 예시 글은 나를 살렸다..
 
-- [https://dev.to/nedsoft/testing-nodejs-express-api-with-jest-and-supertest-1km6](https://dev.to/nedsoft/testing-nodejs-express-api-with-jest-and-supertest-1km6) 
+- [https://medium.com/@natnael.awel/how-to-setup-testing-for-typescript-with-express-js-example-83d3efbb6fd4](https://medium.com/@natnael.awel/how-to-setup-testing-for-typescript-with-express-js-example-83d3efbb6fd4)
+
+이 글은 supertest 예시를 잘 정리해놓은 블로그 글이다.
+
+- [https://velog.io/@modolee/supertest-user-guide-01](https://velog.io/@modolee/supertest-user-guide-01)
 
 이번 프로젝트의 또 다른 목표는 TDD 방식으로 프로젝트를 구현해보는 것이다. 
 
