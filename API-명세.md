@@ -54,3 +54,50 @@
 - 실패
     - `401`: 아이디나 비밀번호가 잘못된 경우
 
+### POST `/api/auth/logout`
+
+로그아웃 api
+
+- 쿠키에 있는 accessToken과 refreshToken을 없앤다
+
+**request**
+
+- 없음
+
+**response**
+
+- 성공: 200
+
+### POST `/api/auth/token`
+
+Access Token 발급 api
+
+- Refresh Token이 유효하다면 Access Token을 재발급 받는다
+- Refresh Token도 만료됐다면 401 에러를 내뱉는다
+
+**request**
+
+```
+{
+	"id": "jindo12"
+}
+```
+
+**cookies**
+
+- 성공 `200`
+    
+```
+    {
+      "accessToken": "eyJhbGciOi...",
+    }
+```
+    
+- 실패 `401`
+- refresh token도 만료돼서 access token을 재발급 받을 수 없는 경우
+    
+```
+    {
+        "error": "토큰이 만료되었습니다"
+    }
+```
