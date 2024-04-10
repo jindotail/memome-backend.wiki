@@ -2,7 +2,7 @@
 
 ### GET `/api/user/:id`
 
-사용자 정보 들고오기 api
+사용자 정보를 가져온다
 
 EX) `/api/user/jindo12`
 
@@ -56,7 +56,7 @@ EX) `/api/user/jindo12`
 
 랜덤 사용자 들고오기 api
 
-count만큼의 랜덤 유저 id, idx를 들고온다
+count만큼의 랜덤 유저 id, idx를 가져온다
 
 EX) `/api/user/random?count=3`
 
@@ -91,7 +91,7 @@ EX) `/api/user/random?count=3`
 
 ### GET `/api/user/:id/password_question`
 
-사용자의 비밀번호 찾기 질문을 들고온다
+사용자의 비밀번호 찾기 질문을 가져온다
 
 EX) `/api/user/jindo12/password_question`
 
@@ -109,7 +109,7 @@ EX) `/api/user/jindo12/password_question`
 
 ### POST `/api/user/:id/password_question`
 
-사용자의 비밀번호 찾기 답변이 맞는지 확인
+사용자의 비밀번호 찾기 답변이 맞는지 확인한다
 
 EX) `/api/user/jindo12/password_question`
 
@@ -133,7 +133,7 @@ EX) `/api/user/jindo12/password_question`
 
 ### PATCH `/api/user/:id`
 
-회원 정보를 변경할 수 있다
+회원 정보를 변경한다
 
 EX) `/api/user/jindo`
 
@@ -141,7 +141,7 @@ EX) `/api/user/jindo`
 
 닉네임 변경
 
-```jsx
+```json
 {
   "nickname": "진도?",
 	"password": "asdf"
