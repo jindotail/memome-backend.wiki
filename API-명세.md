@@ -101,3 +101,33 @@ Access Token 발급 api
 	"error": "토큰이 만료되었습니다"
 }
 ```
+
+### POST `/api/auth/change_password`
+
+비밀번호 변경 api
+
+- 비밀번호 토큰인 `passwordToken`가 존재해야 비밀번호를 변경할 수 있다
+
+**request**
+
+- password에 변경할 비밀번호를 보내준다
+
+```json
+{
+	"id": "jindo12",
+	"password": "1234asd@2"
+}
+```
+
+**response**
+
+- 성공 `200`
+    - 성공한 경우 `passwordToken`는 제거된다
+- 실패 `401`
+    - 토큰이 만료된 경우
+    
+```
+{
+	"error": "토큰이 만료되었습니다"
+}
+```
