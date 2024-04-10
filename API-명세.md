@@ -88,16 +88,16 @@ Access Token 발급 api
 - 성공 `200`
     
 ```
-    {
-      "accessToken": "eyJhbGciOi...",
-    }
+{
+	"accessToken": "eyJhbGciOi...",
+}
 ```
     
 - 실패 `401`
 - refresh token도 만료돼서 access token을 재발급 받을 수 없는 경우
     
 ```
-    {
-        "error": "토큰이 만료되었습니다"
-    }
+{
+	"error": "토큰이 만료되었습니다"
+}
 ```
